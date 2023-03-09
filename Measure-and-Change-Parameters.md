@@ -4,6 +4,7 @@ About how to measure the dimensions of your external monitor and laptop and make
 - [Measure Your External Monitor](#measure-your-external-monitor)
 - [Measure Your Laptop](#measure-your-laptop)
 - [Leg Position and Length](#leg-position-and-length)
+- [Simulate & Do A Test Print](#simulate--do-a-test-print)
 
 ## Parameters in Fusion 360
 
