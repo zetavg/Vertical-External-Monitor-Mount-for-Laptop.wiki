@@ -1,5 +1,9 @@
 About how to measure the dimensions of your external monitor and laptop and make this product fits. You might need a vernier caliper.
 
+- [Parameters in Fusion 360](#parameters-in-fusion-360)
+- [Measure Your External Monitor](#measure-your-external-monitor)
+- [Measure Your Laptop](#measure-your-laptop)
+
 ## Parameters in Fusion 360
 
 <img width="990" src="https://user-images.githubusercontent.com/3784687/224082306-b1b41b33-ae39-42b5-bf36-3934ae7b851b.png">
@@ -28,3 +32,12 @@ If you see any error or warning (red or yellow) in the timeline after updating p
 
 * `monitor_width`, `monitor_height` - the width and height of the **front side** of your external monitor. <img width="720" src="https://user-images.githubusercontent.com/3784687/224096525-6c673cbb-95b7-4f4b-9b1d-2f011d574520.png">
 
+* `mount_hook_vertical_position` - let it be a value that the mounting hook will not block the screen of your external monitor but also be deep enough to provide a stable mount. <br /><img width="934" src="https://user-images.githubusercontent.com/3784687/224101381-cf52d433-8ae1-4457-acf7-d8ac6e25a318.png">
+
+## Measure Your Laptop
+
+* `mount_hook_depth` - let it be a value that the mounting hook will not block the screen of your laptop but also be deep enough to provide a stable mount. <br />![](https://user-images.githubusercontent.com/3784687/224102904-9a9ead19-f8e3-47ed-b5be-ecac36fe3e84.png)
+
+* `mount_hook_thickness` - decide a value that will not be too loose but also provide enough offset. <br />![](https://user-images.githubusercontent.com/3784687/224103521-bc71433a-c9ac-4b02-ac1d-e2b2d58da7f8.png)
+
+* `mount_hook_width` - you might need to adjust this if your external monitor is much larger than your laptop, incase it don't reach. <br />![](https://user-images.githubusercontent.com/3784687/224104408-c26dbbec-f7df-4d0d-9ecb-ac5e9c40b012.png)
