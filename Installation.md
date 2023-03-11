@@ -1,0 +1,2 @@
+![](https://user-images.githubusercontent.com/3784687/224512922-a4155881-bdb8-4333-a784-e19164827562.png)
+A double-sided tape can keep the mount steady on the external monitor and ensure it won’t shake or loose. To remove, use a fishing line to slide in the gap and pull forward and backward to detach the tape.
