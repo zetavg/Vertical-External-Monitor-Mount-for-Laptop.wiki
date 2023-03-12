@@ -20,6 +20,12 @@ _TIP: Uncheck "Automatic Update" on the top-right so that you don't need to wait
 
 If you see any error or warning (red or yellow) in the timeline after updating parameters, it might be caused by fillet sizes, try adjust the errored fillet to a smaller value.
 
+### Parameter Sets
+
+Some [parameter sets are available in the repo](https://github.com/zetavg/Vertical-External-Monitor-Mount-for-Laptop/tree/main/Parameter%20Sets). They can be imported with the [Parameter I/O](https://apps.autodesk.com/FUSION/en/Detail/Index?id=1801418194626000805) plugin.
+
+> Roll history marker to start before importing paramters.
+
 ## Measure Your External Monitor
 
 * `monitor_thickness` - the thickness of your external monitor; choose the thickest part. <br /><img width="833" src="https://user-images.githubusercontent.com/3784687/224087207-dcfe0450-fc9c-481e-849f-4da5a994114f.png">
